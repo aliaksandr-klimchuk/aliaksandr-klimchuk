@@ -14,7 +14,7 @@ My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by prac
 **Telegram:** [alex_klimchuk](https://t.me/alex_klimchuk) \
 **Email:** [alex_klimchuk@icloud.com](mailto:alex_klimchuk@icloud.com)
 
-**Location:** Wroclaw, Poland
+**Location:** Poland
 
 
 ## Current focus
@@ -23,7 +23,8 @@ My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by prac
 - End-to-end delivery with Java, Spring Boot, Vue.js, and TypeScript
 - Cloud-native solutions using GCP and AWS
 - Enterprise security, authentication, authorization, and API integrations
-- Technical leadership, mentoring, delivery planning, and engineering standards
+- Technical leadership, engineering management, people management, mentoring, and technical interviewing
+- Delivery planning, engineering standards, and software quality
 - AI-driven engineering with AWS AI-DLC, Spec-Driven Development, Multi-Agent AI Orchestration, AI Agent Skills, and MCP integrations
 
 ## Languages
