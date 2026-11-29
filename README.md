@@ -1,25 +1,14 @@
 ### Hi there 👋
 
 ## About me
-**Alex** \
-**28 y.o.** \
+**Alex, 28 y.o.** \
 **MBTI type:** ENFJ-A (Protagonist)
 
-I have a **Master's Degree in Computer Science (Artificial Intelligence)**.
+**Master's Degree in Computer Science (Artificial Intelligence)**
 
-**Lead Full-Stack Software Engineer & Technical Lead** \
-with **8+ years** of commercial software development experience.
+**Lead Full-Stack Software Engineer** with **8+ years** of commercial software development experience, specializing in **Java backend development, full-stack engineering, software architecture, distributed systems, cloud-native solutions, technical leadership, and AI-driven software engineering**.
 
-Specializing in **Java backend development, full-stack engineering, software architecture, distributed systems, cloud-native solutions, technical leadership, and AI-driven software engineering**.
-
-My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by practical experience with **AWS, GCP, enterprise security, API integrations, and AI engineering**.
-
-
-### Social Networks
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-klimchuk)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliaksandr-klimchuk)
-
-<!--[CV - Alex Klimchuk](https://drive.google.com/file/d/17y0hGaR1OcTbahvokb9t44GLWrU9DzQ-/view?usp=sharing)-->
+My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by practical experience with **GCP, enterprise security, API integrations, and AI engineering**.
 
 ### Contacts
 **Telegram:** [alex_klimchuk](https://t.me/alex_klimchuk) \
@@ -32,7 +21,7 @@ My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by prac
 
 - Backend architecture, distributed systems, and production reliability
 - End-to-end delivery with Java, Spring Boot, Vue.js, and TypeScript
-- Cloud-native solutions using AWS and GCP
+- Cloud-native solutions using GCP and AWS
 - Enterprise security, authentication, authorization, and API integrations
 - Technical leadership, mentoring, delivery planning, and engineering standards
 - AI-driven engineering with AWS AI-DLC, Spec-Driven Development, Multi-Agent AI Orchestration, AI Agent Skills, and MCP integrations
@@ -66,10 +55,10 @@ My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by prac
 ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=black)
 ![Spring Web MVC](https://img.shields.io/badge/Spring%20Web%20MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=black)
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=black)
+![Spring Quartz](https://img.shields.io/badge/Spring%20Quartz-6DB33F?style=for-the-badge&logo=spring&logoColor=black)
 ![Spring Batch](https://img.shields.io/badge/Spring%20Batch-6DB33F?style=for-the-badge&logo=spring&logoColor=black)
 ![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=black)
 ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=black)
-![Spring Quartz](https://img.shields.io/badge/Spring%20Quartz-6DB33F?style=for-the-badge&logo=spring&logoColor=black)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=black)
 ![Jakarta EE](https://img.shields.io/badge/Jakarta%20EE-E76F00?style=for-the-badge)
@@ -177,22 +166,8 @@ My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by prac
 
 ### Cloud
 
-**AWS**
-
-![Amazon Web Services (AWS)](https://img.shields.io/badge/Amazon%20Web%20Services%20%28AWS%29-FF9900?style=for-the-badge)
-![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge)
-![Amazon ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?style=for-the-badge)
-![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge)
-![AWS IAM](https://img.shields.io/badge/AWS%20IAM-DD344C?style=for-the-badge)
-![Amazon Route 53](https://img.shields.io/badge/Amazon%20Route%2053-8C4FFF?style=for-the-badge)
-![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=for-the-badge)
-![Amazon DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge)
-![Amazon CloudWatch](https://img.shields.io/badge/Amazon%20CloudWatch-759C3E?style=for-the-badge)
-![AWS Secrets Manager](https://img.shields.io/badge/AWS%20Secrets%20Manager-DD344C?style=for-the-badge)
-
-**GCP**
-
 ![Google Cloud Platform (GCP)](https://img.shields.io/badge/Google%20Cloud%20Platform%20%28GCP%29-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
 ![App Engine](https://img.shields.io/badge/App%20Engine-4285F4?style=for-the-badge)
 ![Memcache](https://img.shields.io/badge/Memcache-4285F4?style=for-the-badge)
 ![Cloud Scheduler](https://img.shields.io/badge/Cloud%20Scheduler-4285F4?style=for-the-badge)
@@ -206,6 +181,18 @@ My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by prac
 ![Cloud Spanner](https://img.shields.io/badge/Cloud%20Spanner-4285F4?style=for-the-badge&logo=googlecloudspanner&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+
+![Amazon Web Services (AWS)](https://img.shields.io/badge/Amazon%20Web%20Services%20%28AWS%29-FF9900?style=for-the-badge)
+
+![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge)
+![Amazon ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?style=for-the-badge)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge)
+![AWS IAM](https://img.shields.io/badge/AWS%20IAM-DD344C?style=for-the-badge)
+![Amazon Route 53](https://img.shields.io/badge/Amazon%20Route%2053-8C4FFF?style=for-the-badge)
+![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=for-the-badge)
+![Amazon DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge)
+![Amazon CloudWatch](https://img.shields.io/badge/Amazon%20CloudWatch-759C3E?style=for-the-badge)
+![AWS Secrets Manager](https://img.shields.io/badge/AWS%20Secrets%20Manager-DD344C?style=for-the-badge)
 
 ### Infrastructure
 
@@ -301,8 +288,8 @@ My core stack is **Java, Spring Boot, Vue.js and TypeScript**, supported by prac
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 
